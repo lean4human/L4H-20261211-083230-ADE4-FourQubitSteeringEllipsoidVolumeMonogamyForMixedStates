@@ -37,3 +37,24 @@ The portal freezes the statement below and registers the exact [Lean target](../
     \end{cases}
     $$
     When the marginal of $A$ is pure, the shared state factorizes across $A$ and the other three qubits, and all three steering ellipsoids are singletons.
+
+## Source attribution
+
+Authors: Shuming Cheng, Antony Milne, Michael J. W. Hall, Howard M. Wiseman
+
+Location: Abstract on page one and the conclusion on page seven state the mixed-state conjecture. Section Three, subsection C, pages five and six, gives Equation Twenty-eight and discusses its extension immediately after Equation Thirty-six. Section Two, pages two and three, defines the volumes.
+
+Cheng, Milne, Hall and Wiseman proved the pure-state volume inequality and conjectured the mixed-state extension. The Trureturing dossier derives this extension in prose from its Lean theorem bounding pair correlations for arbitrary four-qubit density states.
+
+Previous manuscript commit: `7932223bd9e0cf7f9c1c574136527c48aafce36a`
+
+## 中文题名
+
+混态四量子比特的导引椭球体积单配性
+
+## 中文题面
+
+Cheng、Milne、Hall 和 Wiseman 证明了下述不等式对纯四量子比特态成立，并猜想它也对混态成立。对每个目标量子比特 $X\in\{B,C,D\}$，以 $v_{X\mid A}$ 表示在 $A$ 上进行局域测量所生成的 $X$ 的导引椭球体积除以单位布洛赫球体积所得的比值。是否每个四量子比特密度算符 $\rho_{ABCD}$ 都满足
+$$
+v_{B\mid A}^{2/3}+v_{C\mid A}^{2/3}+v_{D\mid A}^{2/3}\le 1\ ?
+$$
