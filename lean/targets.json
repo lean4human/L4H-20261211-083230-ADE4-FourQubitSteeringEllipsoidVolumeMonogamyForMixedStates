@@ -24,6 +24,30 @@
           "value": "即使共享的四量子比特态为混态，该不等式也约束同一个量子比特通过局域测量可为三个接收方生成的归一化导引体积的三分之二次幂之和。"
         }
       },
+      "review": {
+        "boundary_cases": "A 的边缘态为纯态时共享态在 A 与其余三个量子比特之间因子化，三个体积为零。边缘态满秩时体积公式的分母严格为正，秩亏的中心化关联矩阵仍可能给出零体积。",
+        "correspondence": {
+          "conclusion": "由同一个 A 导引 B、C、D，将三个按单位布洛赫球归一化的椭球体积各自取三分之二次幂后求和，结果至多为一。",
+          "correspondence": "四位计算基对应四重张量积。迹展开中未测位置的恒等算符实现偏迹，首位置固定为 A，接收方依次对应另外三个位置。两个体积分支与原文体积公式及其边界一致。",
+          "definitions": "原文第二节第二至第六式给出约化态的布洛赫坐标、导引方向以及由中心化关联行列式得到的归一化体积。第八式后的第三页正文给出纯导引边缘态的零体积。",
+          "hypotheses": "四个二能级系统依 A、B、C、D 排列，共享态为其复张量积上任意厄米半正定迹一算符。量词遍历所有秩，包含纯态及导引方边缘态为纯态的混态。",
+          "reviewer": "site-review-SO766L02J6U-kODT-araUxrAWHDZ2QOyEedEP0wJP0k",
+          "scope": "目标覆盖第二十八式的全部混态推广。原文已证同式的纯态特例。第三十六式单独约束纯态自旋关联，第三十七式在四量子比特时给出三除以二的较弱普适体积上界。",
+          "source_statement": "arXiv:1606.02390v2 第一页摘要与第七页结论都将第三节 C 的第二十八式推广至混态列为猜想。第六页第三十六式之后明确该体积推广涵盖所有四量子比特态。"
+        },
+        "dependencies": "陈述依赖计算基与张量积的对应、厄米矩阵的半正定判据、偏迹恒等式及原文第二节的体积公式。后续书面证明另用局域过滤不变性、行列式的算术几何平均比较及全密度态的关联平方和界。",
+        "domains": "全态是十六维复空间上的密度算符。Lean 用四个二值坐标枚举其计算基，在三维实空间计算每个接收方的关联矩阵、归一化体积及体积的实数次幂。",
+        "evidence": {
+          "audit_sha256": "a504fb7dee65991b007887af28895211a789f36d8c350a51758ffbe063ca63cd",
+          "owner_pull_request": 1,
+          "proposal_sha256": "5db2f25eb66cb978b7ec13ebd8206976a0394fcfdb4ba89eb6e702fb68ee7571"
+        },
+        "nonvacuity": "全混合态和纯乘积态都满足密度算符条件。A 与 B 为贝尔对，C、D 各为独立的完全混合态时，联合态为混态，三个体积为一、零、零，达到上界。",
+        "preparer": "site-publication-bcbb3dfb694f04960476b2f7627dd1d9158b8128",
+        "reviewer": "site-review-SO766L02J6U-kODT-araUxrAWHDZ2QOyEedEP0wJP0k",
+        "source_sha256": "c36cd7840a345d3cdeef88ccb2c38fb889048d515740ece7032313d9cee2894d",
+        "target_digest": "786d86decd2243ab5044274d67acdf660c3a6c4a5dd1db9aaf397020bcd7ab4b"
+      },
       "source": {
         "authors": [
           "Shuming Cheng",
@@ -37,7 +61,7 @@
         "revision": "bcbb3dfb694f04960476b2f7627dd1d9158b8128",
         "sha256": "c36cd7840a345d3cdeef88ccb2c38fb889048d515740ece7032313d9cee2894d"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "786d86decd2243ab5044274d67acdf660c3a6c4a5dd1db9aaf397020bcd7ab4b"
     }
   }
