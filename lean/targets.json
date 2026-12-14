@@ -34,8 +34,8 @@
         "locator": "Abstract on page one and the conclusion on page seven state the mixed-state conjecture. Section Three, subsection C, pages five and six, gives Equation Twenty-eight and discusses its extension immediately after Equation Thirty-six. Section Two, pages two and three, defines the volumes.",
         "path": "README.md",
         "prior_credit": "Cheng, Milne, Hall and Wiseman proved the pure-state volume inequality and conjectured the mixed-state extension. The Trureturing dossier derives this extension in prose from its Lean theorem bounding pair correlations for arbitrary four-qubit density states.",
-        "revision": "7932223bd9e0cf7f9c1c574136527c48aafce36a",
-        "sha256": "2b4aa7a5a200c9b19f7e89486b05113014e3cf16103778bf0725cab9bf0da47a"
+        "revision": "bcbb3dfb694f04960476b2f7627dd1d9158b8128",
+        "sha256": "c36cd7840a345d3cdeef88ccb2c38fb889048d515740ece7032313d9cee2894d"
       },
       "state": "preparing",
       "target_digest": "786d86decd2243ab5044274d67acdf660c3a6c4a5dd1db9aaf397020bcd7ab4b"
